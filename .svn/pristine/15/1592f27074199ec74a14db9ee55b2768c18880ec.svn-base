@@ -1,0 +1,6 @@
+
+#Datasource properties
+spring.datasource.url=jdbc:sqlserver://PC8:1433;databaseName=velotech_v3
+spring.datasource.username=sa
+spring.datasource.password=root
+spring.datasource.driverClassName=com.microsoft.sqlserver.jdbc.SQLServerDriver
